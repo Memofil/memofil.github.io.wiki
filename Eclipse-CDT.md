@@ -1,0 +1,1 @@
+Notes et messages d'erreurs provenant d'Eclipse
